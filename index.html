@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>BSEB 12th Toppers Notebook — Handwritten Notes, 10-Year PYQs & Videos</title>
+  <meta name="description" content="Bihar Board Class 12 (BSEB) complete Physics, Chemistry & Biology syllabus with detailed handwritten notes, last 10 year question papers (2016-2025) with fully explained long answers, and topic-wise Hindi & English YouTube videos." />
+  <meta name="theme-color" content="#fdfbf4" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-paper">
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="BSEB 12th Notebook Home">
+        <img src="logo.svg" alt="BSEB 12th Toppers Notebook Logo" class="brand-logo" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-title">BSEB Toppers Notebook</span>
+          <span class="brand-sub">Bihar Board · PCB Handwritten Hub</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#syllabus" class="nav-link" data-nav="syllabus">Syllabus &amp; Notes</a>
+        <a href="#pyq" class="nav-link" data-nav="pyq">10-Year PYQs</a>
+        <a href="#mock" class="nav-link" data-nav="mock">Mock Test</a>
+        <a href="#videos" class="nav-link" data-nav="videos">YouTube Hub</a>
+        <a href="#saved" class="nav-link" data-nav="saved">Saved <span class="nav-count" id="saved-count-desktop">0</span></a>
+      </nav>
+
+      <!-- Header Controls -->
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language mode">
+          <button type="button" class="lang-btn" data-lang="en" title="English Only">EN</button>
+          <button type="button" class="lang-btn active" data-lang="both" title="Bilingual (English + Hindi)">Both</button>
+          <button type="button" class="lang-btn" data-lang="hi" title="Hindi Only">हिंदी</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle Paper or Night Study Mode" title="Toggle Night Mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Global Live Search Bar -->
+    <div class="search-strip">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input
+          type="search"
+          id="global-search"
+          placeholder="Search chapter, formula, long question, year (e.g. Gauss law, DNA, 2024, Haloalkanes)..."
+          autocomplete="off"
+          aria-label="Search syllabus, notes, PYQs, and videos"
+        />
+        <button type="button" class="search-clear" id="search-clear" hidden aria-label="Clear search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="main-content" class="container">
+    <!-- Search Results Overlay View -->
+    <section id="search-results-section" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Search Results</h2>
+          <p class="section-desc" id="search-meta">Showing matches across notes, PYQs &amp; videos</p>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="close-search-btn">Clear Search</button>
+      </div>
+      <div id="search-results-list" class="stack-gap"></div>
+    </section>
+
+    <!-- View 1: Home -->
+    <section id="view-home" class="section-view active">
+      <div class="hero-notebook">
+        <div class="hero-tape" aria-hidden="true"></div>
+        <span class="hero-pill">Bihar School Examination Board (BSEB) · Class 12</span>
+        <h1 class="hero-title">
+          Complete <span class="hl-blue">Physics</span>, <span class="hl-amber">Chemistry</span> &amp; <span class="hl-green">Biology</span><br />
+          <span class="hand-accent">Handwritten Notes &amp; 10-Year Solved Papers</span>
+        </h1>
+        <p class="hero-sub">
+          <span class="txt-en">Every syllabus chapter with realistic handwritten notes, fully explained step-by-step 5-mark long answers (never short summaries!), 2016–2025 BSEB question papers, and topic-wise Hindi &amp; English YouTube videos.</span>
+          <span class="txt-hi">हर अध्याय के असली हैंडरिटन नोट्स, पूरा समझाया गया 5-अंक का दीर्घ उत्तरीय उत्तर, 2016–2025 के 10 साल के प्रश्न-पत्र और टॉपिक-वाइज हिंदी व इंग्लिश यूट्यूब वीडियो।</span>
+        </p>
+        <div class="hero-actions">
+          <a href="#syllabus" class="btn btn-primary" data-nav="syllabus"><span class="txt-en-inline">Open Syllabus &amp; Notes</span><span class="txt-hi-inline">सिलेबस और नोट्स खोलें</span></a>
+          <a href="#pyq" class="btn btn-secondary" data-nav="pyq"><span class="txt-en-inline">10-Year PYQs</span><span class="txt-hi-inline">10 साल के प्रश्न-पत्र</span></a>
+          <a href="#mock" class="btn btn-accent" data-nav="mock"><span class="txt-en-inline">⏱ Start Mock Test</span><span class="txt-hi-inline">⏱ मॉक टेस्ट शुरू करें</span></a>
+          <a href="#videos" class="btn btn-outline" data-nav="videos"><span class="txt-en-inline">YouTube Hub</span><span class="txt-hi-inline">यूट्यूब हब</span></a>
+        </div>
+        <div class="hero-stats" id="hero-stats">
+          <div class="stat-chip">
+            <strong id="stat-chapters">46</strong>
+            <span>Chapters Covered</span>
+          </div>
+          <div class="stat-chip">
+            <strong id="stat-years">10 Yrs</strong>
+            <span>PYQs (2016–2025)</span>
+          </div>
+          <div class="stat-chip">
+            <strong id="stat-long">100%</strong>
+            <span>Detailed Long Answers</span>
+          </div>
+          <div class="stat-chip">
+            <strong id="stat-done">0%</strong>
+            <span>Your Progress</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subject Quick Launch Cards -->
+      <div class="section-head compact-head">
+        <h2 class="section-title">Choose Your Subject <span class="hand-sm">(विषय चुनें)</span></h2>
+      </div>
+      <div class="subject-grid" id="home-subject-grid"></div>
+
+      <!-- Exam Blueprint / Pattern Card -->
+      <div class="notebook-sheet margin-sheet mt-lg">
+        <div class="sheet-header">
+          <span class="sticky-tag tag-yellow">BSEB 12th Exam Pattern</span>
+          <h3 class="hand-heading">70 Marks Theory + 30 Marks Practical Blueprint</h3>
+        </div>
+        <div class="pattern-grid">
+          <div class="pattern-card">
+            <div class="pattern-num">35 Marks</div>
+            <div class="pattern-label">Section A — Objective (MCQs)</div>
+            <p class="pattern-desc">
+              <span class="txt-en">70 MCQs given (answer any 35). 1 mark each. High scoring if formulas &amp; definitions are revised!</span>
+              <span class="txt-hi">70 बहुविकल्पीय प्रश्न दिए जाएंगे (कोई 35 हल करें)। प्रत्येक 1 अंक का।</span>
+            </p>
+          </div>
+          <div class="pattern-card">
+            <div class="pattern-num">20 Marks</div>
+            <div class="pattern-label">Section B — Short Answers</div>
+            <p class="pattern-desc">
+              <span class="txt-en">20 questions given (answer any 10). 2 marks each. Write crisp definitions + formula/example.</span>
+              <span class="txt-hi">20 लघु उत्तरीय प्रश्न (कोई 10 हल करें)। प्रत्येक 2 अंक का।</span>
+            </p>
+          </div>
+          <div class="pattern-card">
+            <div class="pattern-num">15 Marks</div>
+            <div class="pattern-label">Section C — Long Answers</div>
+            <p class="pattern-desc">
+              <span class="txt-en">6 questions given (answer any 3). 5 marks each. Full derivation, labeled diagram &amp; step-by-step explanation!</span>
+              <span class="txt-hi">6 दीर्घ उत्तरीय प्रश्न (कोई 3 हल करें)। प्रत्येक 5 अंक का। पूरा चित्र और चरणबद्ध व्याख्या जरूरी!</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Recommended Long Answers -->
+      <div class="section-head compact-head mt-lg">
+        <div>
+          <h2 class="section-title">Most Repeated 5-Mark Long Questions</h2>
+          <p class="section-desc">Handwritten, step-by-step explained answers straight from the notebook</p>
+        </div>
+        <a href="#pyq" class="btn btn-outline btn-sm" data-nav="pyq">View All PYQs →</a>
+      </div>
+      <div class="featured-grid" id="home-featured-long"></div>
+
+      <!-- Quick Study Channels -->
+      <div class="section-head compact-head mt-lg">
+        <div>
+          <h2 class="section-title">Top Bihar Board YouTube Channels</h2>
+          <p class="section-desc">Verified channels for Hindi &amp; English medium Class 12 preparation</p>
+        </div>
+        <a href="#videos" class="btn btn-outline btn-sm" data-nav="videos">Open Video Hub →</a>
+      </div>
+      <div class="channel-grid" id="home-channel-grid"></div>
+    </section>
+
+    <!-- View 2: Syllabus & Handwritten Notes -->
+    <section id="view-syllabus" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Complete Syllabus &amp; Handwritten Notes</h2>
+          <p class="section-desc">Tap any chapter to open full lined-paper handwritten notes, formulas, diagrams, detailed long answers &amp; videos</p>
+        </div>
+        <div class="progress-pill" id="syllabus-progress-pill">0 / 0 done</div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter syllabus by subject">
+        <button type="button" class="pill-tab active" data-sub="all">All Subjects</button>
+        <button type="button" class="pill-tab pill-physics" data-sub="physics">⚡ Physics (14)</button>
+        <button type="button" class="pill-tab pill-chemistry" data-sub="chemistry">🧪 Chemistry (16)</button>
+        <button type="button" class="pill-tab pill-biology" data-sub="biology">🧬 Biology (16)</button>
+      </div>
+
+      <div id="syllabus-list" class="chapter-grid"></div>
+    </section>
+
+    <!-- View 3: Chapter Detail (Handwritten Notebook Reader) -->
+    <section id="view-chapter" class="section-view" hidden>
+      <div class="reader-topbar">
+        <button type="button" class="btn btn-outline btn-sm" id="back-to-syllabus">← Back to Syllabus</button>
+        <div class="reader-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="chapter-bookmark-btn">☆ Save</button>
+          <button type="button" class="btn btn-outline btn-sm" id="chapter-complete-btn">☐ Mark Done</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">🖨 Print / PDF</button>
+        </div>
+      </div>
+      <div id="chapter-reader-body"></div>
+    </section>
+
+    <!-- View 4: Last 10 Year Question Papers (2016-2025) -->
+    <section id="view-pyq" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Last 10 Years Question Papers <span class="hand-sm">(2016–2025)</span></h2>
+          <p class="section-desc">Bihar Board (BSEB) Class 12 papers with interactive MCQs, short answers, and <strong>fully explained 5-mark handwritten long answers</strong></p>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">🖨 Print Paper</button>
+      </div>
+
+      <!-- Subject Filter -->
+      <div class="filter-bar">
+        <button type="button" class="pill-tab active pill-physics" data-pyq-sub="physics">⚡ Physics</button>
+        <button type="button" class="pill-tab pill-chemistry" data-pyq-sub="chemistry">🧪 Chemistry</button>
+        <button type="button" class="pill-tab pill-biology" data-pyq-sub="biology">🧬 Biology</button>
+      </div>
+
+      <!-- Year Selector Ribbon -->
+      <div class="year-ribbon" id="pyq-year-ribbon" role="tablist" aria-label="Select exam year"></div>
+
+      <!-- Rendered Paper Sheet -->
+      <div id="pyq-paper-container" class="mt-md"></div>
+    </section>
+
+    <!-- View 4B: Mock Test & Practice Arena -->
+    <section id="view-mock" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">
+            <span class="txt-en-inline">BSEB 12th Mock Test &amp; Practice Arena</span>
+            <span class="txt-hi-inline">बिहार बोर्ड 12वीं मॉक टेस्ट एवं अभ्यास केंद्र</span>
+          </h2>
+          <p class="section-desc">
+            <span class="txt-en">Timed practice tests modeled on the real Bihar Board Class 12 MCQ pattern with instant scorecard &amp; detailed review.</span>
+            <span class="txt-hi">असली बिहार बोर्ड पैटर्न पर आधारित समयबद्ध मॉक टेस्ट, तुरंत स्कोरकार्ड और विस्तृत उत्तर समीक्षा के साथ।</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Mock Test Library (60 Unique Tests by Question Paper Type) -->
+      <div id="mock-setup">
+        <div class="notebook-sheet margin-sheet mb-md">
+          <div class="sheet-header">
+            <span class="sticky-tag tag-yellow">
+              <span class="txt-en-inline">60 Unique Mock Tests · BSEB Pattern</span>
+              <span class="txt-hi-inline">60 अलग-अलग मॉक टेस्ट · बिहार बोर्ड पैटर्न</span>
+            </span>
+            <h3 class="hand-heading">
+              <span class="txt-en-inline">Filter by Question Type (1, 2, 5 Marks &amp; Full Paper)</span>
+              <span class="txt-hi-inline">प्रश्न के प्रकार के अनुसार चुनें (1, 2, 5 अंक व पूर्ण पेपर)</span>
+            </h3>
+          </div>
+
+          <div class="filter-bar" id="mock-type-bar">
+            <button type="button" class="pill-tab active" data-mtype="all">
+              <span class="txt-en-inline">All Tests (60)</span>
+              <span class="txt-hi-inline">सभी टेस्ट (60)</span>
+            </button>
+            <button type="button" class="pill-tab" data-mtype="1mark">
+              <span class="txt-en-inline">1-Mark Objective (20)</span>
+              <span class="txt-hi-inline">1-अंक वस्तुनिष्ठ (20)</span>
+            </button>
+            <button type="button" class="pill-tab" data-mtype="2mark">
+              <span class="txt-en-inline">2-Mark Short (20)</span>
+              <span class="txt-hi-inline">2-अंक लघु (20)</span>
+            </button>
+            <button type="button" class="pill-tab" data-mtype="5mark">
+              <span class="txt-en-inline">5-Mark Long (15)</span>
+              <span class="txt-hi-inline">5-अंक दीर्घ (15)</span>
+            </button>
+            <button type="button" class="pill-tab" data-mtype="full">
+              <span class="txt-en-inline">Full Paper (5)</span>
+              <span class="txt-hi-inline">पूर्ण पेपर (5)</span>
+            </button>
+          </div>
+
+          <div class="filter-bar" id="mock-sub-bar">
+            <button type="button" class="pill-tab active" data-mock-sub="all">
+              <span class="txt-en-inline">All Subjects</span>
+              <span class="txt-hi-inline">सभी विषय</span>
+            </button>
+            <button type="button" class="pill-tab pill-physics" data-mock-sub="physics">
+              <span class="txt-en-inline">⚡ Physics</span>
+              <span class="txt-hi-inline">⚡ भौतिकी</span>
+            </button>
+            <button type="button" class="pill-tab pill-chemistry" data-mock-sub="chemistry">
+              <span class="txt-en-inline">🧪 Chemistry</span>
+              <span class="txt-hi-inline">🧪 रसायन</span>
+            </button>
+            <button type="button" class="pill-tab pill-biology" data-mock-sub="biology">
+              <span class="txt-en-inline">🧬 Biology</span>
+              <span class="txt-hi-inline">🧬 जीव विज्ञान</span>
+            </button>
+            <button type="button" class="pill-tab" data-mock-sub="pcb">
+              <span class="txt-en-inline">PCB Mix</span>
+              <span class="txt-hi-inline">PCB मिक्स</span>
+            </button>
+          </div>
+
+          <div id="mock-history-wrap" class="mt-md"></div>
+        </div>
+
+        <div id="mock-test-grid" class="chapter-grid"></div>
+      </div>
+
+      <!-- Active Live Test Panel -->
+      <div id="mock-runner" hidden>
+        <div class="mock-topbar">
+          <div class="mock-meta">
+            <span class="badge badge-year" id="mock-progress-badge">Q 1 / 10</span>
+            <span class="badge badge-mcq" id="mock-subject-badge">PCB</span>
+          </div>
+          <div class="mock-timer" id="mock-timer">10:00</div>
+          <button type="button" class="btn btn-accent btn-sm" id="mock-submit-btn">
+            <span class="txt-en-inline">Submit Test</span>
+            <span class="txt-hi-inline">टेस्ट जमा करें</span>
+          </button>
+        </div>
+
+        <div class="progress-bar-wrap mb-md">
+          <div class="progress-bar-fill" id="mock-progress-fill" style="width:0%; background:var(--phy);"></div>
+        </div>
+
+        <div class="mock-layout">
+          <div id="mock-question-card" class="notebook-sheet"></div>
+          <aside class="mock-palette-box">
+            <div style="font-weight:800; font-size:0.84rem; margin-bottom:0.5rem;">
+              <span class="txt-en-inline">Question Palette</span>
+              <span class="txt-hi-inline">प्रश्न सूची</span>
+            </div>
+            <div id="mock-palette" class="mock-palette"></div>
+            <div class="palette-legend">
+              <span><i class="leg-dot leg-ans"></i> <span class="txt-en-inline">Answered</span><span class="txt-hi-inline">उत्तर दिया</span></span>
+              <span><i class="leg-dot leg-flag"></i> <span class="txt-en-inline">Review</span><span class="txt-hi-inline">समीक्षा</span></span>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Result & Review Panel -->
+      <div id="mock-result" hidden></div>
+    </section>
+
+    <!-- View 5: Topic-Wise YouTube Video Hub -->
+    <section id="view-videos" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Topic-Wise YouTube Video Hub</h2>
+          <p class="section-desc">Direct working YouTube video links for every Physics, Chemistry &amp; Biology chapter in both <strong>Hindi &amp; English</strong></p>
+        </div>
+      </div>
+
+      <div class="video-controls">
+        <div class="filter-bar">
+          <button type="button" class="pill-tab active" data-vid-sub="all">All Subjects</button>
+          <button type="button" class="pill-tab pill-physics" data-vid-sub="physics">Physics</button>
+          <button type="button" class="pill-tab pill-chemistry" data-vid-sub="chemistry">Chemistry</button>
+          <button type="button" class="pill-tab pill-biology" data-vid-sub="biology">Biology</button>
+        </div>
+        <div class="filter-bar">
+          <button type="button" class="pill-tab active" data-vid-lang="all">Hindi + English</button>
+          <button type="button" class="pill-tab" data-vid-lang="hi">हिंदी (Hindi)</button>
+          <button type="button" class="pill-tab" data-vid-lang="en">English</button>
+        </div>
+      </div>
+
+      <div class="notebook-sheet margin-sheet mb-md">
+        <div class="sheet-header">
+          <span class="sticky-tag tag-blue">Direct Channels</span>
+          <h3 class="hand-heading">Verified Bihar Board Class 12 Educators</h3>
+        </div>
+        <div class="channel-grid" id="videos-channel-grid"></div>
+      </div>
+
+      <div id="videos-list" class="video-grid"></div>
+    </section>
+
+    <!-- View 6: Saved Bookmarks & Progress -->
+    <section id="view-saved" class="section-view" hidden>
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Your Saved Notes &amp; Progress</h2>
+          <p class="section-desc">Everything you bookmark is saved safely on your phone/browser (no login needed)</p>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn">Reset Progress</button>
+      </div>
+
+      <div class="progress-dashboard" id="progress-dashboard"></div>
+
+      <div class="section-head compact-head mt-lg">
+        <h3 class="section-title">Bookmarked Chapters &amp; Questions</h3>
+      </div>
+      <div id="saved-list" class="stack-gap"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand-wrap">
+        <img src="logo.svg" alt="BSEB Hub Logo" class="footer-logo" width="38" height="38" />
+        <div>
+          <strong class="footer-brand">BSEB 12th Toppers Notebook</strong>
+          <p class="footer-note">Built for Bihar Board Class 12 Science students · Physics, Chemistry &amp; Biology · Bilingual Hindi + English notes, 10-year PYQs &amp; Mock Tests.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#syllabus" data-nav="syllabus">Syllabus</a>
+        <a href="#pyq" data-nav="pyq">10-Year PYQs</a>
+        <a href="#mock" data-nav="mock">Mock Test</a>
+        <a href="#videos" data-nav="videos">YouTube Hub</a>
+        <a href="#saved" data-nav="saved">Saved</a>
+      </div>
+    </div>
+    <div class="footer-wish">
+      <span class="txt-en-inline">✨ All the best for your Bihar Board Class 12 Exams! ✨</span>
+      <span class="txt-hi-inline">✨ आपकी बिहार बोर्ड कक्षा 12 परीक्षा के लिए ढेर सारी शुभकामनाएँ — All the best! ✨</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="#home" class="mnav-item active" data-nav="home">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#syllabus" class="mnav-item" data-nav="syllabus">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+      <span>Notes</span>
+    </a>
+    <a href="#pyq" class="mnav-item" data-nav="pyq">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg>
+      <span>PYQs</span>
+    </a>
+    <a href="#mock" class="mnav-item" data-nav="mock">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M6.38 18.7 4 21"/><path d="M17.64 18.67 20 21"/></svg>
+      <span>Mock Test</span>
+    </a>
+    <a href="#videos" class="mnav-item" data-nav="videos">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+      <span>Videos</span>
+    </a>
+    <a href="#saved" class="mnav-item" data-nav="saved">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+      <span>Saved</span>
+    </a>
+  </nav>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data Modules (order matters) -->
+  <script src="data/diagrams.js"></script>
+  <script src="data/physics.js"></script>
+  <script src="data/chemistry.js"></script>
+  <script src="data/biology.js"></script>
+  <script src="data/pyq.js"></script>
+  <script src="data/mocktests.js"></script>
+  <script src="data/channels.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
