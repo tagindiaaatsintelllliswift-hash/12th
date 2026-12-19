@@ -1436,3 +1436,188 @@ body.theme-dark .mt-full { background: rgba(34,197,94,0.22); color: #86efac; }
   margin: 1.2rem 0 0.75rem;
   font-weight: 800;
 }
+
+/* =====================================================================
+   UI POLISH LAYER — Premium Glass, Layered Paper, Micro-Interactions
+   ===================================================================== */
+
+/* Top tri-color subject accent bar (Physics · Chemistry · Biology) */
+.site-header::before {
+  content: "";
+  display: block;
+  height: 3.5px;
+  width: 100%;
+  background: linear-gradient(90deg, #1d4ed8 0%, #0d9488 35%, #f59e0b 68%, #15803d 100%);
+}
+.site-header {
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+body.theme-dark .site-header {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Layered real-notebook stack effect on Hero */
+.hero-notebook {
+  border-radius: 24px;
+  box-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.8) inset,
+    0 10px 28px rgba(45, 34, 15, 0.09),
+    0 20px 0 -10px #f0ead9,
+    0 20px 0 -9px var(--border);
+}
+body.theme-dark .hero-notebook {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 16px 38px rgba(0, 0, 0, 0.45),
+    0 18px 0 -10px #121b2e,
+    0 18px 0 -9px var(--border);
+}
+.hero-pill {
+  border: 1px solid rgba(29, 78, 216, 0.18);
+  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.1);
+}
+.stat-chip {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.stat-chip::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--phy), #0d9488);
+  opacity: 0.75;
+}
+.stat-chip:nth-child(2)::before { background: linear-gradient(90deg, #b45309, #f59e0b); }
+.stat-chip:nth-child(3)::before { background: linear-gradient(90deg, #be123c, #fb7185); }
+.stat-chip:nth-child(4)::before { background: linear-gradient(90deg, #15803d, #4ade80); }
+.stat-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: rgba(29, 78, 216, 0.3);
+}
+
+/* Subject, Chapter, Mock & Video Cards — crisp elevation */
+.subject-card,
+.chapter-card,
+.mock-card,
+.video-card,
+.featured-card {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.subject-card:hover,
+.chapter-card:hover,
+.mock-card:hover,
+.video-card:hover,
+.featured-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.11);
+}
+body.theme-dark .subject-card:hover,
+body.theme-dark .chapter-card:hover,
+body.theme-dark .mock-card:hover,
+body.theme-dark .video-card:hover,
+body.theme-dark .featured-card:hover {
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+}
+.sub-icon {
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Elevated Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 6px 18px rgba(29, 78, 216, 0.28);
+}
+.btn-secondary {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  box-shadow: 0 6px 18px rgba(21, 128, 61, 0.25);
+}
+.btn-accent {
+  background: linear-gradient(135deg, #f43f5e, #e11d48);
+  box-shadow: 0 6px 18px rgba(225, 29, 72, 0.26);
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.btn:focus-visible,
+.pill-tab:focus-visible,
+.year-chip:focus-visible,
+.mcq-opt:focus-visible,
+.pal-btn:focus-visible {
+  outline: 2px solid var(--phy);
+  outline-offset: 2px;
+}
+
+/* Filter Pills & Year Chips */
+.filter-bar { scroll-snap-type: x proximity; }
+.pill-tab, .year-chip { scroll-snap-align: start; }
+.pill-tab.active {
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.26);
+}
+.pill-tab.pill-chemistry.active {
+  box-shadow: 0 4px 12px rgba(180, 83, 9, 0.26);
+}
+.pill-tab.pill-biology.active {
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.26);
+}
+.year-chip.active {
+  box-shadow: 0 5px 14px rgba(15, 23, 42, 0.25);
+}
+
+/* MCQ Options & Explanations */
+.mcq-opt {
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.mcq-opt:hover {
+  background: var(--paper);
+  transform: translateX(2px);
+}
+.mcq-explain {
+  border-left: 4px solid var(--phy);
+}
+
+/* Mobile Bottom Nav Active Pill */
+.mnav-item {
+  position: relative;
+  transition: color 0.18s ease;
+}
+.mnav-item.active::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 34px;
+  height: 3.5px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, var(--phy), #0d9488);
+}
+
+/* Footer Wish Polish */
+.footer-wish {
+  background: linear-gradient(90deg, rgba(29,78,216,0.06), rgba(13,148,136,0.07), rgba(21,128,61,0.06));
+  font-size: 1rem;
+  border-top: 2px solid transparent;
+  border-image: linear-gradient(90deg, #1d4ed8, #0d9488, #f59e0b, #15803d) 1;
+}
+
+/* Subtle clean scrollbar on desktop */
+@media (min-width: 900px) {
+  ::-webkit-scrollbar { width: 9px; height: 9px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 999px;
+    border: 2px solid var(--bg);
+  }
+  ::-webkit-scrollbar-thumb:hover { background: var(--ink-muted); }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
